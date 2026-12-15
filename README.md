@@ -15,6 +15,7 @@ assets/site.js         Shared script (copy email button)
 assets/img/<project>/  Images, one folder per project
 netlify.toml           Netlify settings: no build, publish the root, headers
 CHANGELOG.md           What changed in each version
+tickets/               Work board and one file per ticket
 package.json           Holds the current version number only (no dependencies)
 resume.pdf             Linked from the nav on every page
 robots.txt
@@ -58,8 +59,6 @@ git tag -a v1.0.0 -m "1.0.0"
 git push origin v1.0.0
 ```
 
-Then replace `OWNER` in the links at the bottom of `CHANGELOG.md` with your GitHub username.
-
 ## Host it on Netlify
 
 1. In Netlify, choose **Add new site → Import an existing project → GitHub**, and pick `portfolio-site`.
@@ -99,9 +98,13 @@ Netlify docs: [Configure external DNS](https://docs.netlify.com/manage/domains/c
 
    A project still in progress uses `<article class="card soon">` with `<span class="status">In progress</span>` instead of a link (Lunali is set up this way now).
 5. Add `<link rel="canonical">` and `og:url` for the new page, matching its URL on mikey-cabrera.com.
-6. Add a line under `## [Unreleased]` in `CHANGELOG.md`.
+6. Add a line under `## [Unreleased]` in `CHANGELOG.md`, with a link to the project's ticket.
 
 The nav and footer are repeated in each page. If you change them, change them in every `.html` file (search for `<footer>`).
+
+## Track work
+
+Every change starts as a ticket in [`tickets/`](tickets/README.md). The ticket's number goes in the branch name, commits, pull request and changelog, for example `feat/007-lunali-case-study`. The board there shows what's in progress, what's next and what's done.
 
 ## Versions and releases
 
@@ -111,11 +114,11 @@ The site uses [Semantic Versioning](https://semver.org/). The current version is
 - **Minor** (1.1.0): a new project or page, or a new section.
 - **Patch** (1.0.1): typo fixes, copy edits, image swaps, small style fixes.
 
-Day to day, commit and push as usual; Netlify redeploys each push. Note each change under `## [Unreleased]` in `CHANGELOG.md` as you go.
+Day to day, work on a ticket branch and merge it to `main` through a pull request; Netlify redeploys on each merge. Note each change under `## [Unreleased]` in `CHANGELOG.md`, with a link to its ticket.
 
 To cut a release:
 
-1. In `CHANGELOG.md`, rename `## [Unreleased]` to `## [1.1.0] - YYYY-MM-DD`, add a fresh empty `## [Unreleased]` above it, and update the compare links at the bottom.
+1. In `CHANGELOG.md`, rename `## [Unreleased]` to `## [1.1.0] - YYYY-MM-DD`, add a fresh empty `## [Unreleased]` above it, and update the compare links at the bottom. On the ticket board, replace "Unreleased" with the version.
 2. Set the same version in `package.json`.
 3. Commit, tag and push:
 
