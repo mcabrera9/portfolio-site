@@ -5,7 +5,9 @@ This page is the board. It is the only place a ticket's status is recorded.
 
 ## In progress
 
-Nothing right now.
+| ID | Ticket | Type |
+|----|--------|------|
+| 005 | [Publish a general resume](005-general-resume.md) | feat |
 
 ## Backlog
 
@@ -13,7 +15,6 @@ Highest priority first.
 
 | ID | Ticket | Type |
 |----|--------|------|
-| 005 | [Publish a general resume](005-general-resume.md) | feat |
 | 006 | [Choose how visitors get in touch](006-contact-method.md) | feat |
 | 007 | [Lunali case study](007-lunali-case-study.md) | feat |
 

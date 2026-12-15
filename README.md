@@ -13,8 +13,9 @@ site/                    Everything visitors can open; Netlify publishes only th
   assets/styles.css      All styles (light and dark via prefers-color-scheme)
   assets/site.js         Shared script (copy email button)
   assets/img/<project>/  Images, one folder per project
-  resume.pdf             Linked from the nav on every page
+  resume.pdf             Linked from the nav on every page; built from resume/
   robots.txt             Open to all crawlers
+resume/                  Resume source (HTML) and the script that makes the PDF
 project-template.html    Starting point for a new project page
 tickets/                 Work board and one file per ticket
 CHANGELOG.md             What changed in each version
@@ -62,6 +63,17 @@ Netlify publishes only the `site/` folder. Keep anything visitors shouldn't open
 6. Add a line under `## [Unreleased]` in `CHANGELOG.md`, with a link to the project's ticket.
 
 The nav and footer are repeated in each page. If you change them, change them in every `.html` file (search for `<footer>`).
+
+## Update the resume
+
+1. Edit the text in `resume/resume.html`.
+2. Build the PDF. This needs Windows, Microsoft Edge and PowerShell 7:
+
+   ```powershell
+   pwsh -File resume/build.ps1
+   ```
+
+3. Open `site/resume.pdf` and check that it still fits on one page.
 
 ## Track work
 
