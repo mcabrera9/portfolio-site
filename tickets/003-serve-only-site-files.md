@@ -10,9 +10,9 @@ Netlify published the whole repository root, so files such as `README.md` opened
 
 ## Acceptance criteria
 
-- [ ] `/README.md`, `/CHANGELOG.md`, `/package.json` and `/work/_template.html` return the not-found page.
+- [x] `/README.md`, `/CHANGELOG.md`, `/package.json` and `/work/_template.html` return the not-found page.
 - [x] The README covers how to run the project, without launch notes or personal checklists.
-- [ ] Every public page, image and the resume still load.
+- [x] Every public page, image and the resume still load.
 
 ## Notes
 

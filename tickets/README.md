@@ -5,9 +5,7 @@ This page is the board. It is the only place a ticket's status is recorded.
 
 ## In progress
 
-| ID | Ticket | Type |
-|----|--------|------|
-| 003 | [Serve only site files](003-serve-only-site-files.md) | fix |
+Nothing right now.
 
 ## Backlog
 
@@ -24,6 +22,7 @@ Highest priority first.
 
 | ID | Ticket | Type | Release |
 |----|--------|------|---------|
+| 003 | [Serve only site files](003-serve-only-site-files.md) | fix | Unreleased |
 | 002 | [Track work with tickets](002-ticket-workflow.md) | chore | Unreleased |
 | 001 | [Launch the portfolio](001-launch-portfolio.md) | feat | 1.0.0 |
 
