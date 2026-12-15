@@ -10,8 +10,14 @@ All notable changes to the portfolio site are listed here. The format follows
 
 - Ticket board and workflow for tracking changes. ([002](tickets/002-ticket-workflow.md))
 
+### Changed
+
+- Site files moved into `site/`, the only folder Netlify publishes. ([003](tickets/003-serve-only-site-files.md))
+- README trimmed to how the project runs today. ([003](tickets/003-serve-only-site-files.md))
+
 ### Fixed
 
+- Working files such as the README no longer open on the live site. ([003](tickets/003-serve-only-site-files.md))
 - Version links at the bottom of this file. ([002](tickets/002-ticket-workflow.md))
 
 ## [1.0.0] - 2026-12-15

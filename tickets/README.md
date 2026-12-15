@@ -13,8 +13,6 @@ Highest priority first.
 
 | ID | Ticket | Type |
 |----|--------|------|
-| 003 | [Serve only site files](003-serve-only-site-files.md) | fix |
-| 004 | [Decide search engine visibility](004-search-visibility.md) | chore |
 | 005 | [Publish a general resume](005-general-resume.md) | feat |
 | 006 | [Choose how visitors get in touch](006-contact-method.md) | feat |
 | 007 | [Lunali case study](007-lunali-case-study.md) | feat |
@@ -23,6 +21,8 @@ Highest priority first.
 
 | ID | Ticket | Type | Release |
 |----|--------|------|---------|
+| 004 | [Decide search engine visibility](004-search-visibility.md) | chore | Unreleased |
+| 003 | [Serve only site files](003-serve-only-site-files.md) | fix | Unreleased |
 | 002 | [Track work with tickets](002-ticket-workflow.md) | chore | Unreleased |
 | 001 | [Launch the portfolio](001-launch-portfolio.md) | feat | 1.0.0 |
 

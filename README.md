@@ -6,91 +6,52 @@ Plain HTML, CSS and JavaScript. There is no build step and no framework.
 Netlify serves the files as they are and redeploys every time you push to `main`.
 
 ```
-index.html             Home: intro, project cards, how I work, contact
-work/bookclub.html     Bookclub venue website (freelance, original Figma mockups)
-work/_template.html    Starting point for a new project page (not linked)
-404.html               Not-found page (Netlify serves it for any missing URL)
-assets/styles.css      All styles (light and dark via prefers-color-scheme)
-assets/site.js         Shared script (copy email button)
-assets/img/<project>/  Images, one folder per project
-netlify.toml           Netlify settings: no build, publish the root, headers
-CHANGELOG.md           What changed in each version
-tickets/               Work board and one file per ticket
-package.json           Holds the current version number only (no dependencies)
-resume.pdf             Linked from the nav on every page
-robots.txt
+site/                    Everything visitors can open; Netlify publishes only this folder
+  index.html             Home: intro, project cards, how I work, contact
+  work/bookclub.html     Bookclub venue website (freelance, original Figma mockups)
+  404.html               Not-found page (Netlify serves it for any missing URL)
+  assets/styles.css      All styles (light and dark via prefers-color-scheme)
+  assets/site.js         Shared script (copy email button)
+  assets/img/<project>/  Images, one folder per project
+  resume.pdf             Linked from the nav on every page
+  robots.txt             Open to all crawlers
+project-template.html    Starting point for a new project page
+tickets/                 Work board and one file per ticket
+CHANGELOG.md             What changed in each version
+netlify.toml             Netlify settings: no build, publish site/, headers
+package.json             Holds the current version number only (no dependencies)
 ```
 
 ## Preview on your computer
 
 ```bash
-python -m http.server 8000
+python -m http.server 8000 --directory site
 ```
 
 Open http://localhost:8000 and click through every page.
 
-## Before the first push
+## Hosting
 
-Done:
+- **GitHub:** [mcabrera9/portfolio-site](https://github.com/mcabrera9/portfolio-site). Work reaches `main` through pull requests.
+- **Netlify:** the `mcabrera-portfolio` project deploys `main` on every merge, and each pull request gets its own preview link. Settings are in `netlify.toml`.
+- **Domain:** mikey-cabrera.com is registered at GoDaddy, which also runs its DNS. `www` redirects to the bare domain.
+- **HTTPS:** Netlify issues and renews the Let's Encrypt certificate.
 
-- [x] Sims Lifecycle Services case studies removed; no employer examples on the site.
-- [x] All `confirm` tags cleared.
-- [x] `resume.pdf` added (copied from the Pinterest UX Engineer resume, Nov 2026).
+DNS records that point the domain at Netlify:
 
-Only you can decide:
+| Type  | Name | Value |
+|-------|------|-------|
+| A     | @    | `75.2.60.5` |
+| CNAME | www  | `mcabrera-portfolio.netlify.app` |
 
-- [ ] `resume.pdf` shows your phone number and is tailored to the Pinterest role. Swap in a general version without the phone number if you'd rather not publish it.
-- [ ] Your resume describes work at Sims Lifecycle Services. Check you're comfortable with that level of detail being public, or get sign-off.
-- [ ] Email on the page (now: plain text with a Copy button) or a contact form instead (Netlify Forms works with plain HTML).
-- [ ] Bookclub: you're allowed to show the mockups, and the gig photos (faces are fine) can be used.
-
-## Put it on GitHub
-
-Create an empty repository on GitHub named `portfolio-site` (no README, no .gitignore), then in this folder:
-
-```bash
-git init
-git add .
-git commit -m "Release 1.0.0"
-git branch -M main
-git remote add origin https://github.com/<your-username>/portfolio-site.git
-git push -u origin main
-git tag -a v1.0.0 -m "1.0.0"
-git push origin v1.0.0
-```
-
-## Host it on Netlify
-
-1. In Netlify, choose **Add new site → Import an existing project → GitHub**, and pick `portfolio-site`.
-2. Leave **Build command** empty and set **Publish directory** to `.` (the root). `netlify.toml` already says this, so the fields may be filled in for you.
-3. Click **Deploy**. The site goes live at a `*.netlify.app` address within a minute.
-4. From now on, every push to `main` redeploys automatically. Pull requests get their own preview link.
-
-## Connect mikey-cabrera.com (GoDaddy)
-
-The domain stays registered at GoDaddy. You only point its DNS at Netlify.
-
-1. In Netlify, open the site, go to **Domain management → Add a domain**, enter `mikey-cabrera.com` and confirm. Netlify adds `www.mikey-cabrera.com` too and makes the bare domain the primary, so `www` redirects to `mikey-cabrera.com`.
-2. Netlify then shows the DNS records it needs. In GoDaddy, open **My Products → mikey-cabrera.com → DNS** and set:
-
-   | Type  | Name | Value |
-   |-------|------|-------|
-   | A     | @    | The IP Netlify shows (its load balancer, currently `75.2.60.5`) |
-   | CNAME | www  | Your Netlify address, like `your-site-name.netlify.app` |
-
-   Delete any other `A` record on `@` and any GoDaddy "parked" or forwarding setting for the domain, or visitors may land on the GoDaddy parking page.
-3. Wait for DNS to update (usually under an hour, up to a day). Netlify shows a check next to each domain when it's working.
-4. Netlify issues a free HTTPS certificate (Let's Encrypt) on its own once DNS checks pass. Under **Domain management → HTTPS** you can click **Verify DNS configuration** to speed it up.
-
-If anything differs from these steps, follow what the Netlify dashboard shows: its values are the source of truth.
-Netlify docs: [Configure external DNS](https://docs.netlify.com/manage/domains/configure-domains/configure-external-dns/).
+Netlify publishes only the `site/` folder. Keep anything visitors shouldn't open outside it.
 
 ## Add a new project (for example, Lunali)
 
-1. Copy `work/_template.html` to `work/<project-slug>.html`, such as `work/lunali.html`.
+1. Copy `project-template.html` to `site/work/<project-slug>.html`, such as `site/work/lunali.html`.
 2. Replace every CAPITALISED placeholder. Write real alt text for each image.
-3. Put images in `assets/img/<project-slug>/`. Resize them to about 1200px wide and save as JPG (photos) or PNG (lettering, UI with flat color).
-4. In `index.html`, add a card to the `#work` section, newest first. A finished project is a link:
+3. Put images in `site/assets/img/<project-slug>/`. Resize them to about 1200px wide and save as JPG (photos) or PNG (lettering, UI with flat color).
+4. In `site/index.html`, add a card to the `#work` section, newest first. A finished project is a link:
 
    ```html
    <a class="card" href="work/lunali.html"><span class="label">Side project · Design and code</span><h3>Lunali: find your pattern in the sky</h3><p>One-sentence summary.</p><span class="more">Read the case study →</span></a>
