@@ -5,7 +5,9 @@ This page is the board. It is the only place a ticket's status is recorded.
 
 ## In progress
 
-Nothing right now.
+| ID | Ticket | Type |
+|----|--------|------|
+| 003 | [Serve only site files](003-serve-only-site-files.md) | fix |
 
 ## Backlog
 
@@ -13,7 +15,6 @@ Highest priority first.
 
 | ID | Ticket | Type |
 |----|--------|------|
-| 003 | [Serve only site files](003-serve-only-site-files.md) | fix |
 | 004 | [Decide search engine visibility](004-search-visibility.md) | chore |
 | 005 | [Publish a general resume](005-general-resume.md) | feat |
 | 006 | [Choose how visitors get in touch](006-contact-method.md) | feat |
