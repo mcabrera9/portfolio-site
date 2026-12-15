@@ -12,7 +12,7 @@ The current file was written for one application.
 
 - [x] `resume.pdf` is a general version for UX engineer and design technologist roles.
 - [x] Its contact details have been checked against what should be public.
-- [ ] The resume link works on every page.
+- [x] The resume link works on every page.
 
 ## Notes
 

@@ -5,9 +5,7 @@ This page is the board. It is the only place a ticket's status is recorded.
 
 ## In progress
 
-| ID | Ticket | Type |
-|----|--------|------|
-| 005 | [Publish a general resume](005-general-resume.md) | feat |
+Nothing right now.
 
 ## Backlog
 
@@ -22,6 +20,7 @@ Highest priority first.
 
 | ID | Ticket | Type | Release |
 |----|--------|------|---------|
+| 005 | [Publish a general resume](005-general-resume.md) | feat | Unreleased |
 | 004 | [Decide search engine visibility](004-search-visibility.md) | chore | Unreleased |
 | 003 | [Serve only site files](003-serve-only-site-files.md) | fix | Unreleased |
 | 002 | [Track work with tickets](002-ticket-workflow.md) | chore | Unreleased |
