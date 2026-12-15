@@ -12,6 +12,7 @@ All notable changes to the portfolio site are listed here. The format follows
 
 ### Changed
 
+- General resume for UX engineer and design technologist roles, built from `resume/resume.html`. ([005](tickets/005-general-resume.md))
 - Site files moved into `site/`, the only folder Netlify publishes. ([003](tickets/003-serve-only-site-files.md))
 - README trimmed to how the project runs today. ([003](tickets/003-serve-only-site-files.md))
 

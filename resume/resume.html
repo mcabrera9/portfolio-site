@@ -1,0 +1,278 @@
+<!doctype html>
+<!-- Source for site/resume.pdf. Edit the text here, then run resume/build.ps1. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Michael Anthony Cabrera, UX Engineer: Resume</title>
+    <meta name="author" content="Michael Anthony Cabrera" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,700&display=block"
+    />
+    <style>
+      @page {
+        size: 8.5in 11in;
+        margin: 0;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        width: 612pt;
+        height: 792pt;
+        padding: 50pt 40pt 0;
+        font:
+          9pt/11.2pt Roboto,
+          Arial,
+          sans-serif;
+        color: #231f20;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      h1,
+      h2 {
+        font-family: "Source Serif 4", Georgia, serif;
+        font-weight: 700;
+      }
+      h1 {
+        font-size: 37pt;
+        line-height: 38.5pt;
+        letter-spacing: -0.3pt;
+      }
+      h2 {
+        font-size: 24pt;
+        line-height: 28pt;
+        padding-bottom: 4pt;
+        border-bottom: 0.75pt solid #ccc;
+        margin-bottom: 16pt;
+      }
+      h3 {
+        font-size: 12pt;
+        line-height: 14.5pt;
+      }
+      header {
+        display: flex;
+        justify-content: space-between;
+      }
+      .contact {
+        list-style: none;
+        width: 176pt;
+        padding-top: 12pt;
+        font-size: 9.2pt;
+      }
+      .contact li {
+        display: flex;
+        align-items: center;
+        gap: 10pt;
+        margin-bottom: 11.5pt;
+      }
+      .contact svg {
+        width: 14pt;
+        height: 14pt;
+        flex: none;
+      }
+      .intro {
+        font-size: 10.2pt;
+        line-height: 14.2pt;
+        margin: 23pt 0 20pt;
+        max-width: 490pt;
+      }
+      .cols {
+        display: flex;
+        justify-content: space-between;
+      }
+      main {
+        width: 324pt;
+      }
+      aside {
+        width: 170pt;
+      }
+      .org {
+        font-size: 12pt;
+        line-height: 16.5pt;
+      }
+      .date {
+        font-style: italic;
+        line-height: 12pt;
+      }
+      .job + .job {
+        margin-top: 20pt;
+      }
+      .job ul {
+        margin-top: 11pt;
+        padding-left: 13.5pt;
+      }
+      .job li {
+        margin-bottom: 4.5pt;
+        padding-left: 0;
+      }
+      .job li::marker {
+        font-size: 7pt;
+      }
+      .edu {
+        margin-bottom: 18pt;
+      }
+      .edu .org {
+        margin: 3pt 0;
+      }
+      .edu p {
+        line-height: 12.5pt;
+      }
+      .skill {
+        margin-bottom: 18pt;
+      }
+      .skill h3 {
+        font-size: 11pt;
+        margin-bottom: 2pt;
+      }
+      .skill p {
+        line-height: 12.2pt;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Michael<br />Anthony Cabrera</h1>
+      <ul class="contact">
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"
+            /></svg
+          ><a href="mailto:michaelanthonycabrera8@gmail.com"
+            >michaelanthonycabrera8@gmail.com</a
+          >
+        </li>
+        <li>
+          <svg
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            fill="none"
+            stroke="#000"
+            stroke-width="2"
+          >
+            <circle cx="12" cy="12" r="9" />
+            <path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18" /></svg
+          ><a href="https://mikey-cabrera.com">mikey-cabrera.com</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.800 7-13a7 7 0 0 0-7-7zm0 9.500a2.500 2.500 0 1 1 0-5 2.500 2.500 0 0 1 0 5z"
+            /></svg
+          >Chicago, Illinois
+        </li>
+      </ul>
+    </header>
+    <p class="intro">
+      <b>UX engineer with 5+ years of experience who bridges design and code</b>
+      through design systems, tokens and accessibility-first interfaces. I hand
+      designs to engineers, verify builds against them, and use generative AI to
+      design, prototype, and build tooling.
+    </p>
+    <div class="cols">
+      <main>
+        <h2>Experience</h2>
+        <section class="job">
+          <h3>IT UX Engineer</h3>
+          <p class="org">Global enterprise services company, Chicago, IL</p>
+          <p class="date">January 2026 – Present</p>
+          <ul>
+            <li>
+              Built the design system for a new client and partner portal: 31
+              documented components, 103 color tokens, 8 themes (4 light + 4
+              dark) on a commercial Blazor library.
+            </li>
+            <li>
+              Published design system tokens with an Azure pipeline that mapped
+              and exported Figma variables to Telerik Themebuilder as a package
+              to be used by a web application.
+            </li>
+            <li>Prototyped in Figma and Claude Design.</li>
+            <!-- <li>Built Claude skills for designers and engineers, including one that checked designs and interfaces against WCAG and ADA requirements; verified AI output against web accessibility checkers and sources.</li> -->
+            <li>
+              Led design handoff to engineers and verified implementations
+              against them; mentored engineers by onboarding them to the design
+              system, paired on components and gave design and code review
+              feedback.
+            </li>
+            <li>
+              Documented a legacy warehouse app’s design system from its code
+              and contributed to 3 phases of usability updates.
+            </li>
+          </ul>
+        </section>
+        <section class="job">
+          <h3>Freelance UI/UX Designer</h3>
+          <p class="org">Bookclub, Chicago, IL</p>
+          <p class="date">April 2024 – March 2025</p>
+          <ul>
+            <li>
+              Designed an interactive website prototype for a new music venue
+              using Figma and Creative Cloud.
+            </li>
+            <li>
+              Worked with stakeholders and web engineers to communicate design
+              patterns and themes across the website.
+            </li>
+          </ul>
+        </section>
+        <section class="job">
+          <h3>Software Engineer</h3>
+          <p class="org">The Washington Post, Washington, D.C.</p>
+          <p class="date">May 2020 – April 2024</p>
+          <ul>
+            <li>
+              Built and maintained full-stack web applications (JavaScript,
+              TypeScript, Tailwind, React) with data integration and third-party
+              services on AWS (Lambda, API Gateway, S3).
+            </li>
+            <li>
+              Improved reliability with CloudWatch and Datadog monitoring and
+              incident response.
+            </li>
+          </ul>
+        </section>
+      </main>
+      <aside>
+        <section class="edu">
+          <h2>Education</h2>
+          <h3>Bachelor of Science in Software Engineering</h3>
+          <p class="org">Loyola University Chicago</p>
+          <p class="date">2016 – 2020</p>
+          <p>Minors: Studio Art,<br />Visual Communication</p>
+          <p>Graduated <i>cum laude</i></p>
+        </section>
+        <section>
+          <h2>Skills</h2>
+          <div class="skill">
+            <h3>Front end:</h3>
+            <p>
+              JavaScript, TypeScript, React, Next.js, Node.js, HTML, CSS,
+              Tailwind, ThreeJS, Blazor
+            </p>
+          </div>
+          <div class="skill">
+            <h3>Design systems &amp; accessibility:</h3>
+            <p>
+              Telerik Themebuilder, Storybook, Figma variables, theme pipelines,
+              WCAG 2.2 AA, EN 301 549, keyboard and focus design
+            </p>
+          </div>
+          <div class="skill">
+            <h3>Design &amp; AI:</h3>
+            <p>Figma, Claude Design, Copilot, Adobe Creative Cloud</p>
+          </div>
+          <div class="skill">
+            <h3>Tools:</h3>
+            <p>AWS, Azure DevOps, Docker, GitHub, Jira, Datadog</p>
+          </div>
+        </section>
+      </aside>
+    </div>
+  </body>
+</html>

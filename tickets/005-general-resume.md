@@ -10,6 +10,10 @@ The current file was written for one application.
 
 ## Acceptance criteria
 
-- [ ] `resume.pdf` is a general version for UX engineer and design technologist roles.
-- [ ] Its contact details have been checked against what should be public.
-- [ ] The resume link works on every page.
+- [x] `resume.pdf` is a general version for UX engineer and design technologist roles.
+- [x] Its contact details have been checked against what should be public.
+- [x] The resume link works on every page.
+
+## Notes
+
+The resume is now an HTML file exported to PDF, so text changes are tracked like the rest of the site.
