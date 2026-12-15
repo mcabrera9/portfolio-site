@@ -5,9 +5,7 @@ This page is the board. It is the only place a ticket's status is recorded.
 
 ## In progress
 
-| ID | Ticket | Type |
-|----|--------|------|
-| 002 | [Track work with tickets](002-ticket-workflow.md) | chore |
+Nothing right now.
 
 ## Backlog
 
@@ -25,6 +23,7 @@ Highest priority first.
 
 | ID | Ticket | Type | Release |
 |----|--------|------|---------|
+| 002 | [Track work with tickets](002-ticket-workflow.md) | chore | Unreleased |
 | 001 | [Launch the portfolio](001-launch-portfolio.md) | feat | 1.0.0 |
 
 ## How a ticket moves
