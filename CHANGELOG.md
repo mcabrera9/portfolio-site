@@ -6,6 +6,14 @@ All notable changes to the portfolio site are listed here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Ticket board and workflow for tracking changes. ([002](tickets/002-ticket-workflow.md))
+
+### Fixed
+
+- Version links at the bottom of this file. ([002](tickets/002-ticket-workflow.md))
+
 ## [1.0.0] - 2026-12-15
 
 First public version, hosted on Netlify at mikey-cabrera.com.
@@ -20,5 +28,5 @@ First public version, hosted on Netlify at mikey-cabrera.com.
 - Not-found page.
 - Resume download (`resume.pdf`).
 
-[Unreleased]: https://github.com/OWNER/portfolio-site/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/OWNER/portfolio-site/releases/tag/v1.0.0
+[Unreleased]: https://github.com/mcabrera9/portfolio-site/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/mcabrera9/portfolio-site/releases/tag/v1.0.0
