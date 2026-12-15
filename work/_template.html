@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PROJECT TITLE | Michael Cabrera</title>
+<meta name="description" content="ONE-SENTENCE SUMMARY, also used on the home page card.">
+<meta property="og:title" content="PROJECT TITLE | Michael Cabrera">
+<meta property="og:description" content="ONE-SENTENCE SUMMARY, also used on the home page card.">
+<meta property="og:type" content="website">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="site-nav" aria-label="Site">
+  <a class="brand" href="../index.html">Michael Cabrera</a>
+  <ul><li><a href="../index.html#work" aria-current="page">Work</a></li><li><a href="../resume.pdf">Resume</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav>
+<main id="main" class="wrap" style="margin-top:8px">
+<p style="margin-top:24px"><a href="../index.html#work">← All work</a></p>
+<!-- Optional note about the source of the images:
+<div class="notice" role="note" style="margin-top:24px"><span aria-hidden="true">◇</span><span><b>Original design files.</b> What the images are and anything a reader should know.</span></div>
+-->
+<!--
+  New project page. Copy this file to work/<project-slug>.html, replace every
+  CAPITALISED placeholder, put images in assets/img/<project-slug>/, then add a
+  card to the #work section of index.html and a line to CHANGELOG.md.
+  Files starting with _ are not linked anywhere and are blocked from search by robots.txt.
+-->
+<section class="case" id="project">
+  <div class="case-head">
+    <span class="label">CATEGORY · DISCIPLINE</span>
+    <h2>PROJECT TITLE</h2>
+    <div class="meta"><span>Client: CLIENT OR "Side project"</span><span>Role: YOUR ROLE</span><span>START to END</span><span>Tools: TOOLS</span></div>
+  </div>
+  <div class="two">
+    <div class="stack prose">
+      <p>THE PROBLEM AND WHO IT WAS FOR.</p>
+      <p>WHAT YOU MADE AND THE IDEA BEHIND IT.</p>
+    </div>
+    <div class="stack">
+      <h3>Decisions in the design</h3>
+      <ul class="plain">
+        <li><b>DECISION.</b> WHY, AND WHAT IT TRADED AWAY.</li>
+      </ul>
+    </div>
+  </div>
+
+  <figure class="shot">
+    <div class="frame" tabindex="0" aria-label="SCREEN NAME, scrollable">
+      <img src="../assets/img/PROJECT-SLUG/IMAGE.jpg" width="1200" height="800" loading="lazy" alt="DESCRIBE WHAT THE SCREEN SHOWS.">
+    </div>
+    <figcaption>CAPTION.</figcaption>
+  </figure>
+
+  <div class="two">
+    <div class="stack">
+      <h3>Outcome</h3>
+      <p>WHAT HAPPENED. BE HONEST ABOUT WHAT SHIPPED.</p>
+    </div>
+    <div class="stack">
+      <h3>What I'd do next</h3>
+      <p>NEXT STEP.</p>
+    </div>
+  </div>
+</section>
+
+<nav class="pager" aria-label="More work"><a href="../index.html#work">← All work</a></nav>
+<footer>
+  <span class="label" id="contact">Background and contact</span>
+  <p>Software Engineer, national news publisher, 2020 to 2024: React, TypeScript, Tailwind, AWS Lambda, API Gateway, S3, CloudWatch and Datadog. Freelance UI/UX Designer, 2024 to 2025. B.S. Software Engineering, Loyola University Chicago, cum laude.</p>
+  <p style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">Contact: <span id="email">michaelanthonycabrera8@gmail.com</span> <button class="copy" type="button" id="copy">Copy email</button></p>
+</footer>
+</main>
+<script src="../assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+# Changelog
+
+All notable changes to the portfolio site are listed here. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow
+[Semantic Versioning](https://semver.org/).
+
+## [Unreleased]
+
+## [1.0.0] - 2026-12-15
+
+First public version, hosted on Netlify at mikey-cabrera.com.
+
+### Added
+
+- Home page with intro, projects, how I work and contact.
+- Bookclub case study: freelance website design for a Chicago music venue.
+- Lunali listed as an in-progress project.
+- Page template for new projects (`work/_template.html`).
+- `netlify.toml` with security headers and image caching.
+- Not-found page.
+- Resume download (`resume.pdf`).
+
+[Unreleased]: https://github.com/OWNER/portfolio-site/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/OWNER/portfolio-site/releases/tag/v1.0.0
