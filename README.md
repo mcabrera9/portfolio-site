@@ -6,25 +6,26 @@ Plain HTML, CSS and JavaScript. There is no build step and no framework.
 Netlify serves the files as they are and redeploys every time you push to `main`.
 
 ```
-index.html             Home: intro, project cards, how I work, contact
-work/bookclub.html     Bookclub venue website (freelance, original Figma mockups)
-work/_template.html    Starting point for a new project page (not linked)
-404.html               Not-found page (Netlify serves it for any missing URL)
-assets/styles.css      All styles (light and dark via prefers-color-scheme)
-assets/site.js         Shared script (copy email button)
-assets/img/<project>/  Images, one folder per project
-netlify.toml           Netlify settings: no build, publish the root, headers
-CHANGELOG.md           What changed in each version
-tickets/               Work board and one file per ticket
-package.json           Holds the current version number only (no dependencies)
-resume.pdf             Linked from the nav on every page
-robots.txt
+site/                    Everything visitors can open; Netlify publishes only this folder
+  index.html             Home: intro, project cards, how I work, contact
+  work/bookclub.html     Bookclub venue website (freelance, original Figma mockups)
+  404.html               Not-found page (Netlify serves it for any missing URL)
+  assets/styles.css      All styles (light and dark via prefers-color-scheme)
+  assets/site.js         Shared script (copy email button)
+  assets/img/<project>/  Images, one folder per project
+  resume.pdf             Linked from the nav on every page
+  robots.txt             Open to all crawlers
+project-template.html    Starting point for a new project page
+tickets/                 Work board and one file per ticket
+CHANGELOG.md             What changed in each version
+netlify.toml             Netlify settings: no build, publish site/, headers
+package.json             Holds the current version number only (no dependencies)
 ```
 
 ## Preview on your computer
 
 ```bash
-python -m http.server 8000
+python -m http.server 8000 --directory site
 ```
 
 Open http://localhost:8000 and click through every page.
@@ -43,14 +44,14 @@ DNS records that point the domain at Netlify:
 | A     | @    | `75.2.60.5` |
 | CNAME | www  | `mcabrera-portfolio.netlify.app` |
 
-Netlify publishes the whole repository, so any file that isn't part of the site needs a rule in `netlify.toml` that sends it to the not-found page.
+Netlify publishes only the `site/` folder. Keep anything visitors shouldn't open outside it.
 
 ## Add a new project (for example, Lunali)
 
-1. Copy `work/_template.html` to `work/<project-slug>.html`, such as `work/lunali.html`.
+1. Copy `project-template.html` to `site/work/<project-slug>.html`, such as `site/work/lunali.html`.
 2. Replace every CAPITALISED placeholder. Write real alt text for each image.
-3. Put images in `assets/img/<project-slug>/`. Resize them to about 1200px wide and save as JPG (photos) or PNG (lettering, UI with flat color).
-4. In `index.html`, add a card to the `#work` section, newest first. A finished project is a link:
+3. Put images in `site/assets/img/<project-slug>/`. Resize them to about 1200px wide and save as JPG (photos) or PNG (lettering, UI with flat color).
+4. In `site/index.html`, add a card to the `#work` section, newest first. A finished project is a link:
 
    ```html
    <a class="card" href="work/lunali.html"><span class="label">Side project · Design and code</span><h3>Lunali: find your pattern in the sky</h3><p>One-sentence summary.</p><span class="more">Read the case study →</span></a>
