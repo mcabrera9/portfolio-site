@@ -13,4 +13,4 @@ As the site's maintainer, I want to choose when the site appears in search resul
 
 ## Notes
 
-No code change was needed. Blocking crawlers was considered and turned down, because the site is meant to be found.
+No code change was needed. Blocking crawlers was considered and turned down.
